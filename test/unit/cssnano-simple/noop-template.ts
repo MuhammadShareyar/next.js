@@ -1,3 +1,4 @@
+// This is a test comment for scan test
 export default function noop(strings: TemplateStringsArray, ...keys: string[]) {
   const lastIndex = strings.length - 1
   return (
